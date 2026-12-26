@@ -1,0 +1,734 @@
+{
+  "labels": {
+    "s:channels": [
+      "3",
+      "6",
+      "section.3"
+    ],
+    "s:escape": [
+      "11",
+      "30",
+      "section.11"
+    ],
+    "s:image": [
+      "4",
+      "9",
+      "section.4"
+    ],
+    "s:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "s:one": [
+      "6",
+      "16",
+      "section.6"
+    ],
+    "s:pair": [
+      "5",
+      "12",
+      "section.5"
+    ],
+    "s:periodic": [
+      "9",
+      "21",
+      "section.9"
+    ],
+    "s:runs": [
+      "10",
+      "26",
+      "section.10"
+    ],
+    "s:setup": [
+      "2",
+      "4",
+      "section.2"
+    ],
+    "s:spectrum": [
+      "8",
+      "19",
+      "section.8"
+    ],
+    "s:uniform": [
+      "7",
+      "18",
+      "section.7"
+    ],
+    "where:add": [
+      "8",
+      "20",
+      "section*.41"
+    ],
+    "where:assign": [
+      "4",
+      "9",
+      "section*.16"
+    ],
+    "where:atoms": [
+      "9",
+      "25",
+      "section*.52"
+    ],
+    "where:band": [
+      "10.1",
+      "27",
+      "section*.56"
+    ],
+    "where:bump": [
+      "5",
+      "14",
+      "section*.28"
+    ],
+    "where:cells": [
+      "9",
+      "24",
+      "section*.50"
+    ],
+    "where:channel": [
+      "3",
+      "6",
+      "section*.10"
+    ],
+    "where:closure": [
+      "4",
+      "11",
+      "section*.19"
+    ],
+    "where:comparison": [
+      "11",
+      "31",
+      "section*.64"
+    ],
+    "where:conj": [
+      "1",
+      "2",
+      "section*.2"
+    ],
+    "where:core": [
+      "5.3",
+      "15",
+      "section*.31"
+    ],
+    "where:cover": [
+      "3",
+      "6",
+      "section*.13"
+    ],
+    "where:cubes": [
+      "3",
+      "7",
+      "section*.14"
+    ],
+    "where:cyclic": [
+      "5.2",
+      "13",
+      "section*.25"
+    ],
+    "where:decay": [
+      "5",
+      "13",
+      "section*.27"
+    ],
+    "where:defect": [
+      "4.2",
+      "12",
+      "section*.20"
+    ],
+    "where:deform": [
+      "5",
+      "15",
+      "section*.30"
+    ],
+    "where:density": [
+      "5",
+      "13",
+      "section*.24"
+    ],
+    "where:embedding": [
+      "11",
+      "31",
+      "section*.63"
+    ],
+    "where:error": [
+      "8.2",
+      "20",
+      "section*.40"
+    ],
+    "where:escape": [
+      "11.1",
+      "30",
+      "section*.61"
+    ],
+    "where:exp": [
+      "8.3",
+      "21",
+      "section*.42"
+    ],
+    "where:fiber": [
+      "5",
+      "13",
+      "section*.26"
+    ],
+    "where:filter": [
+      "5",
+      "15",
+      "section*.29"
+    ],
+    "where:hop": [
+      "6",
+      "16",
+      "section*.34"
+    ],
+    "where:ideal": [
+      "2",
+      "4",
+      "section*.5"
+    ],
+    "where:infty": [
+      "3",
+      "6",
+      "section*.11"
+    ],
+    "where:join": [
+      "9",
+      "23",
+      "section*.47"
+    ],
+    "where:lift": [
+      "2",
+      "5",
+      "section*.8"
+    ],
+    "where:line": [
+      "6",
+      "17",
+      "section*.35"
+    ],
+    "where:many": [
+      "8",
+      "21",
+      "section*.43"
+    ],
+    "where:matching": [
+      "2",
+      "5",
+      "section*.9"
+    ],
+    "where:mean": [
+      "10",
+      "29",
+      "section*.60"
+    ],
+    "where:modes": [
+      "9",
+      "25",
+      "section*.51"
+    ],
+    "where:normal": [
+      "4",
+      "10",
+      "section*.18"
+    ],
+    "where:numeric": [
+      "10",
+      "29",
+      "section*.59"
+    ],
+    "where:order": [
+      "2",
+      "4",
+      "section*.6"
+    ],
+    "where:outgoing": [
+      "9",
+      "24",
+      "section*.48"
+    ],
+    "where:position": [
+      "9",
+      "26",
+      "section*.53"
+    ],
+    "where:recurrence": [
+      "4.1",
+      "9",
+      "section*.17"
+    ],
+    "where:rho": [
+      "3",
+      "6",
+      "section*.12"
+    ],
+    "where:run": [
+      "10",
+      "26",
+      "section*.54"
+    ],
+    "where:runest": [
+      "10",
+      "28",
+      "section*.57"
+    ],
+    "where:seam": [
+      "6",
+      "17",
+      "section*.36"
+    ],
+    "where:sector": [
+      "7.1",
+      "18",
+      "section*.37"
+    ],
+    "where:selected": [
+      "9",
+      "22",
+      "section*.44"
+    ],
+    "where:seq": [
+      "11",
+      "30",
+      "section*.62"
+    ],
+    "where:shape": [
+      "9",
+      "22",
+      "section*.45"
+    ],
+    "where:space": [
+      "2",
+      "4",
+      "section*.4"
+    ],
+    "where:spectrum": [
+      "8.1",
+      "19",
+      "section*.39"
+    ],
+    "where:spin": [
+      "10",
+      "26",
+      "section*.55"
+    ],
+    "where:states": [
+      "5",
+      "16",
+      "section*.33"
+    ],
+    "where:strict": [
+      "4",
+      "12",
+      "section*.22"
+    ],
+    "where:tails": [
+      "2",
+      "5",
+      "section*.7"
+    ],
+    "where:tensor": [
+      "4",
+      "9",
+      "section*.15"
+    ],
+    "where:tight": [
+      "5.1",
+      "12",
+      "section*.23"
+    ],
+    "where:velocity": [
+      "9",
+      "22",
+      "section*.46"
+    ],
+    "where:wave": [
+      "11",
+      "31",
+      "section*.65"
+    ],
+    "where:window": [
+      "7.2",
+      "18",
+      "section*.38"
+    ]
+  },
+  "pdf": "87ced08442bd0147399d5e0d344cf2f48579b1176231061c8520e422b4b4d73a",
+  "review": {
+    "items": {
+      "70:C^{-1/2}": {
+        "reason": "This is an inverse square root of the operator C of this row.",
+        "row": 83
+      },
+      "70:C^{1/2}": {
+        "reason": "This is a square root of the operator C of this row.",
+        "row": 83
+      },
+      "70:H_j": {
+        "reason": "This is the Hamiltonian of this row at particle number j.",
+        "row": 66
+      },
+      "70:H_{j_i}": {
+        "reason": "This is the Hamiltonian of this row at the particle number of one part.",
+        "row": 66
+      },
+      "70:H_{n_i}": {
+        "reason": "This is the Hamiltonian of this row at the particle number of one cluster.",
+        "row": 66
+      },
+      "70:I_1": {
+        "reason": "This is the ideal of this row for one particle.",
+        "row": 14
+      },
+      "70:I_2": {
+        "reason": "This is the ideal of this row for two particles.",
+        "row": 14
+      },
+      "70:I_j": {
+        "reason": "This is the ideal of this row at particle number j.",
+        "row": 14
+      },
+      "70:I_{j_i}": {
+        "reason": "This is the ideal of this row at the particle number of one part.",
+        "row": 14
+      },
+      "70:L^2": {
+        "reason": "This is the square-integrable space over the momentum box of this row.",
+        "row": 77
+      },
+      "70:P_1": {
+        "reason": "This is the separation projection of this row at distance one.",
+        "row": 46
+      },
+      "70:Q_R^{(m)}": {
+        "reason": "This is the projection of this row at the indicated level.",
+        "row": 26
+      },
+      "70:Q_j": {
+        "reason": "This is the far-region projection of this row at radius j.",
+        "row": 11
+      },
+      "70:Q_{R-b}": {
+        "reason": "This is the far-region projection of this row at a smaller radius.",
+        "row": 11
+      },
+      "70:U^2": {
+        "reason": "This is the square of the on-site coupling listed in this row.",
+        "row": 47
+      },
+      "70:V_{4,2}": {
+        "reason": "This is the split operator of this row for four sites with two active.",
+        "row": 19
+      },
+      "70:W^2": {
+        "reason": "This is the square of the range-two coupling listed in this row.",
+        "row": 47
+      },
+      "70:\\R^d": {
+        "reason": "This is the d-fold product of the real line of this row.",
+        "row": 4
+      },
+      "70:\\Z^d": {
+        "reason": "This is the d-fold product of the integers of this row.",
+        "row": 4
+      },
+      "70:\\clspan": {
+        "reason": "This names the closed linear span that defines the orbit span of this row.",
+        "row": 43
+      },
+      "70:\\delta^2": {
+        "reason": "This is the square of the parameter of the filter listed in this row.",
+        "row": 62
+      },
+      "70:\\diam": {
+        "reason": "This is the diameter that this row writes as D(X).",
+        "row": 11
+      },
+      "70:\\mathcalE": {
+        "reason": "This is the pair of limit spaces listed in this row.",
+        "row": 90
+      },
+      "70:\\mathcalM": {
+        "reason": "This is the multiplier algebra of this row, applied here to the uniform Roe algebra.",
+        "row": 17
+      },
+      "70:\\operatorname{distance}": {
+        "reason": "The word names the metric distance inside the positive part of this row.",
+        "row": 52
+      },
+      "70:\\operatorname{span}": {
+        "reason": "This is the linear span of the two modes listed in this row.",
+        "row": 79
+      },
+      "70:\\rho": {
+        "reason": "This is the representation of this row written without its indices.",
+        "row": 25
+      },
+      "70:\\xi": {
+        "reason": "This is the initial vector whose evolution this row denotes with a time index.",
+        "row": 39
+      },
+      "70:\\xi_{t+s}": {
+        "reason": "This is the orbit vector of this row at the shifted time.",
+        "row": 39
+      },
+      "70:a^2": {
+        "reason": "This is the square of the fiber hopping listed in this row.",
+        "row": 44
+      },
+      "70:b_\\lambda": {
+        "reason": "This is the operator that the compression of this row acts on, one for each partition.",
+        "row": 32
+      },
+      "70:b_i": {
+        "reason": "These are the tensor factors that the assignment rule of this row distributes to regions.",
+        "row": 33
+      },
+      "70:c_y": {
+        "reason": "This is the annihilator of this row at another site.",
+        "row": 34
+      },
+      "70:c_{x'}": {
+        "reason": "This is the annihilator of this row at a second site.",
+        "row": 34
+      },
+      "70:e^{-2ita\\cos\\theta}": {
+        "reason": "This is a time phase at the energy set by the fiber hopping of this row.",
+        "row": 44
+      },
+      "70:e^{-isH}": {
+        "reason": "This is the unitary evolution of the Hamiltonian over a time increment.",
+        "row": 39
+      },
+      "70:e^{-isK}": {
+        "reason": "This is the unitary evolution of the generator K over a time increment.",
+        "row": 39
+      },
+      "70:e^{-itH}": {
+        "reason": "This is the unitary evolution generated by the Hamiltonian and time of this row.",
+        "row": 39
+      },
+      "70:e^{-itK}": {
+        "reason": "This is the unitary evolution of the generator K over the time of this row.",
+        "row": 39
+      },
+      "70:e^{-it\\mathcalD}": {
+        "reason": "This is the free evolution generated by the operator of this row.",
+        "row": 76
+      },
+      "70:e^{\\pmi\\theta}": {
+        "reason": "This is the boundary phase of the quasi-momentum listed in this row.",
+        "row": 93
+      },
+      "70:e^{itH_n}": {
+        "reason": "This is the interacting evolution that defines the wave limit of this row.",
+        "row": 76
+      },
+      "70:e_1": {
+        "reason": "This is the first of the two distinct limiting energies of this row.",
+        "row": 43
+      },
+      "70:e_2": {
+        "reason": "This is the second of the two distinct limiting energies of this row.",
+        "row": 43
+      },
+      "70:j_1": {
+        "reason": "This is the first part of the partition listed in this row.",
+        "row": 29
+      },
+      "70:j_m": {
+        "reason": "This is the last part of the partition listed in this row.",
+        "row": 29
+      },
+      "70:n_{x+1}": {
+        "reason": "This is the occupation number of this row at the neighboring site.",
+        "row": 41
+      },
+      "70:p_{j+2}": {
+        "reason": "This is the label of this row two steps further on.",
+        "row": 80
+      },
+      "70:q^2": {
+        "reason": "This is the square of the geometric decay ratio listed in this row.",
+        "row": 48
+      },
+      "70:q^{r-2}": {
+        "reason": "This is a power of the geometric decay ratio listed in this row.",
+        "row": 48
+      },
+      "70:t^{-N}": {
+        "reason": "This is an inverse power of the time listed in this row.",
+        "row": 39
+      },
+      "70:t_j^2": {
+        "reason": "This is the square of the internal hopping listed in this row.",
+        "row": 78
+      },
+      "70:t_l": {
+        "reason": "This is the internal hopping of this row at another index.",
+        "row": 78
+      },
+      "70:target-row-18@where:tails": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 18
+      },
+      "70:target-row-19@where:lift": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 19
+      },
+      "70:target-row-20@where:lift": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 20
+      },
+      "70:target-row-22@where:channel": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 22
+      },
+      "70:target-row-27@where:cubes": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 27
+      },
+      "70:target-row-32@where:tensor": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 32
+      },
+      "70:target-row-34@where:normal": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 34
+      },
+      "70:target-row-35@where:normal": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 35
+      },
+      "70:target-row-36@where:closure": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 36
+      },
+      "70:target-row-39@where:tight": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 39
+      },
+      "70:target-row-3@where:space": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 3
+      },
+      "70:target-row-42@where:cyclic": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 42
+      },
+      "70:target-row-48@where:decay": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 48
+      },
+      "70:target-row-49@where:decay": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 49
+      },
+      "70:target-row-50@where:decay": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 50
+      },
+      "70:target-row-54@where:core": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 54
+      },
+      "70:target-row-57@where:line": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 57
+      },
+      "70:target-row-60@where:sector": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 60
+      },
+      "70:target-row-62@where:window": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 62
+      },
+      "70:target-row-65@where:error": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 65
+      },
+      "70:target-row-67@where:add": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 67
+      },
+      "70:target-row-69@where:exp": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 69
+      },
+      "70:target-row-72@where:shape": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 72
+      },
+      "70:target-row-74@where:velocity": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 74
+      },
+      "70:target-row-75@where:velocity": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 75
+      },
+      "70:target-row-82@where:position": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 82
+      },
+      "70:target-row-84@where:spin": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 84
+      },
+      "70:target-row-8@where:space": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 8
+      },
+      "70:target-row-92@where:embedding": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 92
+      },
+      "70:target-row-93@where:wave": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 93
+      },
+      "70:target-row-95@where:wave": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 95
+      },
+      "70:target-row-9@where:space": {
+        "reason": "The symbols of this row are introduced in the statement or passage that begins at this anchor.",
+        "row": 9
+      },
+      "70:u_r": {
+        "reason": "This is a component of the unnormalized eigenvector listed in this row.",
+        "row": 48
+      },
+      "70:v_{j+1}": {
+        "reason": "This is the second mode of this row at the next index.",
+        "row": 79
+      },
+      "70:x^2": {
+        "reason": "This is the argument of the filter function listed in this row.",
+        "row": 62
+      },
+      "70:x_1": {
+        "reason": "This labels a particle position inside the basis states of this row.",
+        "row": 8
+      },
+      "70:x_2": {
+        "reason": "This labels a particle position inside the basis states of this row.",
+        "row": 8
+      },
+      "70:x_3": {
+        "reason": "This labels a particle position inside the basis states of this row.",
+        "row": 8
+      },
+      "70:x_4": {
+        "reason": "This labels a particle position inside the basis states of this row.",
+        "row": 8
+      },
+      "70:x_j": {
+        "reason": "These are the terms of the bounded sequences on which this row builds the representation.",
+        "row": 92
+      }
+    },
+    "source": "79927e9e448295a3bb8762d1e25711310d9ad87bdc5257c06c015d873e7f5a2a"
+  },
+  "source": "79927e9e448295a3bb8762d1e25711310d9ad87bdc5257c06c015d873e7f5a2a",
+  "version": "1.0"
+}
