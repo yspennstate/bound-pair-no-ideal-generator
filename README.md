@@ -9,3 +9,17 @@ For a fixed number of fermions on an infinite Delone set we characterize the joi
 Paper: [bound-pair-no-ideal-generator.pdf](bound-pair-no-ideal-generator.pdf)
 
 DOI: [10.5281/zenodo.25653548](https://doi.org/10.5281/zenodo.25653548)
+
+## Files
+
+- `bound-pair-no-ideal-generator.tex`, `bound-pair-no-ideal-generator.pdf`: the paper
+- `figures.py`: computes the data and draws the data figures (Python 3, NumPy, Matplotlib)
+- `islands.csv`, `relative.csv`, `tails.csv`, `thresholds.csv`: the data behind the figures
+- `bound-pair-no-ideal-generator.notation.json`: the symbol map for the table of notation
+
+## Reproducing the figures
+
+    python figures.py
+    pdflatex bound-pair-no-ideal-generator.tex
+    pdflatex bound-pair-no-ideal-generator.tex
+    pdflatex bound-pair-no-ideal-generator.tex
